@@ -7,6 +7,9 @@ Official website: https://openai.com/chatgpt
 🎬 FlexClip: Create engaging videos in minutes.
 Official website: https://www.flexclip.com/
 
+LobbyClip: two-photo hotel-lobby duo videos; free photo-layout previews and paid MP4 generation.
+Official website: https://www.lobbyclip.com/
+
 🔍 TubeBuddy: Optimize titles, tags, and thumbnails.
 Official website: https://www.tubebuddy.com/
 
